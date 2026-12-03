@@ -6,19 +6,9 @@
   <p><b>Full-Stack Software Engineer · AI Integration · Web Security Enthusiast</b></p>
 
   <p>
-    <a href="[https://github.com/Khang05ct](https://github.com/Khang05ct)">
-      <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
-    </a>
-    <a href="mailto:khangdoan.dev@gmail.com">
-      <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
-    </a>
-    <a href="[https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)">
-      <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" />
-    </a>
-  </p>
-
-  <p>
-    <img src="[https://komarev.com/ghpvc/?username=Khang05ct&label=PROFILE%20VIEWS&color=7aa2f7&style=flat-square](https://komarev.com/ghpvc/?username=Khang05ct&label=PROFILE%20VIEWS&color=7aa2f7&style=flat-square)" alt="Profile Views" />
+    <a href="https://github.com/Khang05ct"><b>GitHub</b></a> ·
+    <a href="mailto:khangdoan.dev@gmail.com"><b>Email</b></a> ·
+    <a href="https://www.linkedin.com/in/your-profile"><b>LinkedIn</b></a>
   </p>
 </div>
 
