@@ -64,7 +64,7 @@ I am a **Software Engineering undergraduate** based in Ho Chi Minh City, Vietnam
         <li><b>Commerce Flow:</b> Dynamic product filtering, stateful cart management, and order lifecycle tracking.</li>
       </ul>
       <p>
-        <a href="[https://github.com/Khang05ct/minishop-2305CT2326](https://github.com/Khang05ct/minishop-2305CT2326)"><b>🔗 View Repository →</b></a>
+        <a href="[https://github.com/Khang05ct/minishop-2305CT2326](https://github.com/Khang05ct/minishop-2305CT2326)"><b>🔗 View Repository →https://github.com/HVU-04210-261/minishop-2305CT2326</b></a>
       </p>
     </td>
   </tr>
