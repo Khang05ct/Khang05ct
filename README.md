@@ -51,7 +51,7 @@ I am a **Software Engineering undergraduate** based in Ho Chi Minh City, Vietnam
         <li><b>Operations:</b> Barcode checkout, Cash/QR invoicing, low-stock alerts, and pet/customer CRM.</li>
       </ul>
       <p>
-        <a href="[https://github.com/Khang05ct](https://github.com/Khang05ct)"><b>🔗 View Repository →</b></a>
+        <a href="[https://github.com/Khang05ct](https://github.com/Khang05ct)"><b>🔗 View Repository →https://github.com/Khang05ct/POS-PET-PLUS</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
