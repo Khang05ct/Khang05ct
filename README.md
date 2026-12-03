@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://github.com/Khang05ct"><b>GitHub</b></a> ·
-    <a href="mailto://tcy20bdoanquangkhang@gmail.com"><b>Email</b></a> ·
+    <a href="mailto:https://mail.google.com/mail/u/0/#inbox"><b>Email</b></a> ·
     <a href="https://www.linkedin.com/in/your-profile"><b>LinkedIn</b></a>
   </p>
 </div>
